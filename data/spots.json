@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-29T05:46:15Z",
+ "generated": "2026-12-29T14:32:47Z",
  "spot_count": 65,
  "status_counts": {
   "closed": 0,
-  "advisory": 7,
-  "open": 42,
-  "unknown": 16
+  "advisory": 23,
+  "open": 40,
+  "unknown": 2
  },
  "sources": {
   "sd_sdbeachinfo": {
    "ok": true,
-   "seconds": 8.6
+   "seconds": 10.0
   },
   "la_dph_map_kml": {
    "ok": true,
@@ -18,7 +18,7 @@
   },
   "la_dph_page": {
    "ok": true,
-   "seconds": 0.6
+   "seconds": 0.4
   },
   "oc_ocbeachinfo": {
    "ok": true,
@@ -34,15 +34,15 @@
   },
   "healthebay_grades": {
    "ok": true,
-   "seconds": 0.7
+   "seconds": 0.5
   },
   "ndbc_water_temp": {
    "ok": true,
-   "seconds": 8.4
+   "seconds": 10.7
   },
   "nws_rain_KLAX": {
    "ok": true,
-   "seconds": 0.9
+   "seconds": 1.0
   },
   "nws_rain_KSNA": {
    "ok": true,
@@ -68,11 +68,9 @@
     "advisory_until": "2026-12-24T16:00:00Z",
     "advisory_ended": null
    },
-   "map_updated": "Monday December 28, 2026 11:00am",
+   "map_updated": "Tuesday December 29, 2026 5:00 am",
    "map_colors": [
-    "009D57",
-    "F4EB37",
-    "FFFFFF"
+    "F4EB37"
    ]
   },
   "oc": {
@@ -98,48 +96,48 @@
   "rain": {
    "Los Angeles": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "Orange": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "San Diego": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
    "Ventura": {
     "station": "KOXR",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.08,
+    "last_rain": "2026-12-29T07:51:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:51:00Z",
-    "observations": 58
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 60
    },
    "Santa Barbara": {
     "station": "KSBA",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 58
+    "inches_72h": 0.14,
+    "last_rain": "2026-12-29T05:53:00Z",
+    "rain_flag": true,
+    "hours_remaining": 63,
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    }
   }
  },
@@ -171,23 +169,23 @@
     "site": "Sands at Coal Oil Point",
     "id": 71
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 67.6,
    "temp_source": "NOAA NDBC 46053 \u2013 EAST SANTA BARBARA  - 12NM Southwest of Santa Barbara, CA",
    "temp_station": "46053",
    "temp_distance_km": 18.3,
-   "temp_time": "2026-12-29T05:20:00Z",
+   "temp_time": "2026-12-29T14:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSBA",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 58
+    "inches_72h": 0.14,
+    "last_rain": "2026-12-29T05:53:00Z",
+    "rain_flag": true,
+    "hours_remaining": 63,
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Leadbetter Point",
@@ -216,23 +214,23 @@
     "site": "Leadbetter Beach at Honda Creek",
     "id": 75
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 67.6,
    "temp_source": "NOAA NDBC 46053 \u2013 EAST SANTA BARBARA  - 12NM Southwest of Santa Barbara, CA",
    "temp_station": "46053",
    "temp_distance_km": 22.0,
-   "temp_time": "2026-12-29T05:20:00Z",
+   "temp_time": "2026-12-29T14:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSBA",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 58
+    "inches_72h": 0.14,
+    "last_rain": "2026-12-29T05:53:00Z",
+    "rain_flag": true,
+    "hours_remaining": 63,
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Carpinteria State Beach",
@@ -261,23 +259,23 @@
     "site": "Carpinteria State Beach at Carpinteria Creek",
     "id": 80
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 67.6,
    "temp_source": "NOAA NDBC 46053 \u2013 EAST SANTA BARBARA  - 12NM Southwest of Santa Barbara, CA",
    "temp_station": "46053",
    "temp_distance_km": 33.7,
-   "temp_time": "2026-12-29T05:20:00Z",
+   "temp_time": "2026-12-29T14:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSBA",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 58
+    "inches_72h": 0.14,
+    "last_rain": "2026-12-29T05:53:00Z",
+    "rain_flag": true,
+    "hours_remaining": 63,
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Rincon",
@@ -312,21 +310,21 @@
     "site": "Rincon Beach- South of Creek",
     "id": 83
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 67.6,
    "temp_source": "NOAA NDBC 46053 \u2013 EAST SANTA BARBARA  - 12NM Southwest of Santa Barbara, CA",
    "temp_station": "46053",
    "temp_distance_km": 36.5,
-   "temp_time": "2026-12-29T05:20:00Z",
+   "temp_time": "2026-12-29T14:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KOXR",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.08,
+    "last_rain": "2026-12-29T07:51:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:51:00Z",
-    "observations": 58
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -357,21 +355,21 @@
     "site": "Surfer's Point at Seaside- Across from Handicap Footpath",
     "id": 95
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 67.6,
    "temp_source": "NOAA NDBC 46053 \u2013 EAST SANTA BARBARA  - 12NM Southwest of Santa Barbara, CA",
    "temp_station": "46053",
    "temp_distance_km": 49.4,
-   "temp_time": "2026-12-29T05:20:00Z",
+   "temp_time": "2026-12-29T14:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KOXR",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.08,
+    "last_rain": "2026-12-29T07:51:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:51:00Z",
-    "observations": 58
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -414,21 +412,21 @@
     "site": "Promenade Park- Paseo De Playa Street",
     "id": 97
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 67.6,
    "temp_source": "NOAA NDBC 46053 \u2013 EAST SANTA BARBARA  - 12NM Southwest of Santa Barbara, CA",
    "temp_station": "46053",
    "temp_distance_km": 50.3,
-   "temp_time": "2026-12-29T05:20:00Z",
+   "temp_time": "2026-12-29T14:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KOXR",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.08,
+    "last_rain": "2026-12-29T07:51:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:51:00Z",
-    "observations": 58
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -475,17 +473,17 @@
    "temp_source": "NOAA NDBC 46025 \u2013 Santa Monica Basin - 33NM WSW of Santa Monica, CA",
    "temp_station": "46025",
    "temp_distance_km": 45.7,
-   "temp_time": "2026-12-29T05:10:00Z",
+   "temp_time": "2026-12-29T14:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KOXR",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.08,
+    "last_rain": "2026-12-29T07:51:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:51:00Z",
-    "observations": 58
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -520,17 +518,17 @@
    "temp_source": "NOAA NDBC 46025 \u2013 Santa Monica Basin - 33NM WSW of Santa Monica, CA",
    "temp_station": "46025",
    "temp_distance_km": 43.2,
-   "temp_time": "2026-12-29T05:10:00Z",
+   "temp_time": "2026-12-29T14:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KOXR",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.08,
+    "last_rain": "2026-12-29T07:51:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:51:00Z",
-    "observations": 58
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -541,27 +539,27 @@
    "lat": 34.0445,
    "lon": -118.9338,
    "blurb": "a rocky right point at Arroyo Sequit Creek with a beginner-friendly beach break inside",
-   "status": "unknown",
-   "status_detail": "DPH map shows no recent sample results for these stations",
+   "status": "advisory",
+   "status_detail": "DPH map: DPH10 Leo Carillo State Beach exceeds State standards / rain advisory (yellow); DPH10B Leo Carillo State Beach exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "DPH10",
      "name": "DPH10 Leo Carillo State Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "DPH10B",
      "name": "DPH10B Leo Carillo State Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "C",
     "wet": "ns",
@@ -569,21 +567,21 @@
     "site": "Leo Carrillo Beach, at Arroyo Sequit Creek mouth",
     "id": 1
    },
-   "water_temp_f": 68.5,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46268 \u2013 Topanga Nearshore, CA (103)",
    "temp_station": "46268",
    "temp_distance_km": 32.9,
-   "temp_time": "2026-12-29T04:00:00Z",
+   "temp_time": "2026-12-29T12:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -594,41 +592,41 @@
    "lat": 34.0138,
    "lon": -118.8213,
    "blurb": "a long, exposed beach break that picks up almost any swell, with heavy shorebreak on bigger days",
-   "status": "unknown",
-   "status_detail": "DPH map shows no recent sample results for these stations",
+   "status": "advisory",
+   "status_detail": "DPH map: DPH7 Zuma Creek at Zuma Beach exceeds State standards / rain advisory (yellow); DPH7B Zuma Creek at Zuma Beach exceeds State standards / rain advisory (yellow); DPH8 Trancas Creek at Zuma Beach exceeds State standards / rain advisory (yellow); DPH8B Trancas Creek at Zuma Beach exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "DPH7",
      "name": "DPH7 Zuma Creek at Zuma Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "DPH7B",
      "name": "DPH7B Zuma Creek at Zuma Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "DPH8",
      "name": "DPH8 Trancas Creek at Zuma Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "DPH8B",
      "name": "DPH8B Trancas Creek at Zuma Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -636,21 +634,21 @@
     "site": "Zuma Beach at Zuma Creek mouth",
     "id": 4
    },
-   "water_temp_f": 68.5,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46268 \u2013 Topanga Nearshore, CA (103)",
    "temp_station": "46268",
    "temp_distance_km": 22.4,
-   "temp_time": "2026-12-29T04:00:00Z",
+   "temp_time": "2026-12-29T12:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -661,20 +659,20 @@
    "lat": 34.0138,
    "lon": -118.7919,
    "blurb": "a reef and point setup under the Point Dume headland that works on west swells",
-   "status": "unknown",
-   "status_detail": "DPH map shows no recent sample results for these stations",
+   "status": "advisory",
+   "status_detail": "DPH map: SMB-O-1 Point Dume exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "SMB-O-1",
      "name": "SMB-O-1 Point Dume",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "A",
     "wet": "ns",
@@ -682,21 +680,21 @@
     "site": "Walnut Creek outlet, projection of Wildlife Road",
     "id": 595
    },
-   "water_temp_f": 68.5,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46268 \u2013 Topanga Nearshore, CA (103)",
    "temp_station": "46268",
    "temp_distance_km": 19.7,
-   "temp_time": "2026-12-29T04:00:00Z",
+   "temp_time": "2026-12-29T12:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -707,41 +705,41 @@
    "lat": 34.0311,
    "lon": -118.6823,
    "blurb": "First Point Malibu, the iconic right-hand point break next to the Malibu Pier and Malibu Lagoon",
-   "status": "open",
-   "status_detail": null,
+   "status": "advisory",
+   "status_detail": "DPH map: DPH3 Malibu Point at Surfrider Beach exceeds State standards / rain advisory (yellow); SMB-MC2 Surfrider Beach exceeds State standards / rain advisory (yellow); DPH 002 Malibu Pier exceeds State standards / rain advisory (yellow); DPH 002B Malibu Pier exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "DPH3",
      "name": "DPH3 Malibu Point at Surfrider Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "SMB-MC2",
      "name": "SMB-MC2 Surfrider Beach",
-     "color": "009D57",
-     "status": "open",
-     "label": "meets State standards"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "DPH 002",
      "name": "DPH 002 Malibu Pier",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "DPH 002B",
      "name": "DPH 002B Malibu Pier",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -749,21 +747,21 @@
     "site": "Surfrider Beach at Malibu Colony fence",
     "id": 8
    },
-   "water_temp_f": 68.5,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46268 \u2013 Topanga Nearshore, CA (103)",
    "temp_station": "46268",
    "temp_distance_km": 9.7,
-   "temp_time": "2026-12-29T04:00:00Z",
+   "temp_time": "2026-12-29T12:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -774,27 +772,27 @@
    "lat": 34.0381,
    "lon": -118.5829,
    "blurb": "a fast right-hand cobble point at the mouth of Topanga Creek",
-   "status": "open",
-   "status_detail": null,
+   "status": "advisory",
+   "status_detail": "DPH map: SMB-1-18 Topanga County Beach exceeds State standards / rain advisory (yellow); SMB-2-1 Topanga County Beach exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "SMB-1-18",
      "name": "SMB-1-18 Topanga County Beach",
-     "color": "009D57",
-     "status": "open",
-     "label": "meets State standards"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "SMB-2-1",
      "name": "SMB-2-1 Topanga County Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "F",
     "wet": "ns",
@@ -802,21 +800,21 @@
     "site": "Topanga Beach at creek mouth",
     "id": 14
    },
-   "water_temp_f": 68.5,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46268 \u2013 Topanga Nearshore, CA (103)",
    "temp_station": "46268",
    "temp_distance_km": 1.8,
-   "temp_time": "2026-12-29T04:00:00Z",
+   "temp_time": "2026-12-29T12:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -827,34 +825,34 @@
    "lat": 34.0391,
    "lon": -118.5507,
    "blurb": "a right point at the bottom of Sunset Boulevard with mellow peaks along Will Rogers State Beach",
-   "status": "unknown",
-   "status_detail": "DPH map shows no recent sample results for these stations",
+   "status": "advisory",
+   "status_detail": "DPH map: DPH101 Will Rogers State Beach exceeds State standards / rain advisory (yellow); DPH102 Will Rogers State Beach exceeds State standards / rain advisory (yellow); DPH102B Will Rogers State Beach exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "DPH101",
      "name": "DPH101 Will Rogers State Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "DPH102",
      "name": "DPH102 Will Rogers State Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "DPH102B",
      "name": "DPH102B Will Rogers State Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -862,21 +860,21 @@
     "site": "Will Rogers State Beach at 17200 PCH (1/4 mile east of Sunset drain)",
     "id": 15
    },
-   "water_temp_f": 68.5,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46268 \u2013 Topanga Nearshore, CA (103)",
    "temp_station": "46268",
    "temp_distance_km": 3.2,
-   "temp_time": "2026-12-29T04:00:00Z",
+   "temp_time": "2026-12-29T12:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -888,7 +886,7 @@
    "lon": -118.4978,
    "blurb": "a beach break alongside the Santa Monica Pier, best on south swells with a morning offshore",
    "status": "advisory",
-   "status_detail": "DPH map: SMB 3-3 Santa Monica State Beach exceeds State standards / rain advisory (yellow)",
+   "status_detail": "DPH map: SMB 3-3 Santa Monica State Beach exceeds State standards / rain advisory (yellow); SMB-3-4 Santa Monica State Beach exceeds State standards / rain advisory (yellow); DPH106 Santa Monica State Beach exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "SMB 3-3",
@@ -900,21 +898,21 @@
     {
      "id": "SMB-3-4",
      "name": "SMB-3-4 Santa Monica State Beach",
-     "color": "009D57",
-     "status": "open",
-     "label": "meets State standards"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "DPH106",
      "name": "DPH106 Santa Monica State Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "F",
     "wet": "ns",
@@ -922,21 +920,21 @@
     "site": "Santa Monica Municipal Pier",
     "id": 23
    },
-   "water_temp_f": 67.1,
+   "water_temp_f": 66.7,
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 0.2,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T13:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -947,34 +945,34 @@
    "lat": 33.9889,
    "lon": -118.4787,
    "blurb": "a sand-bar peak that forms beside the Venice breakwater, the classic Dogtown wave",
-   "status": "unknown",
-   "status_detail": "DPH map shows no recent sample results for these stations",
+   "status": "advisory",
+   "status_detail": "DPH map: DPH107 Venice City Beach exceeds State standards / rain advisory (yellow); DPH107B Venice City Beach exceeds State standards / rain advisory (yellow); SMB-3-8 Venice City Beach exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "DPH107",
      "name": "DPH107 Venice City Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "DPH107B",
      "name": "DPH107B Venice City Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "SMB-3-8",
      "name": "SMB-3-8 Venice City Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -982,21 +980,21 @@
     "site": "Venice Beach at Brooks Ave. drain",
     "id": 28
    },
-   "water_temp_f": 67.1,
+   "water_temp_f": 66.7,
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 2.9,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T13:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -1007,20 +1005,20 @@
    "lat": 33.9782,
    "lon": -118.4679,
    "blurb": "peaky beach-break waves on both sides of the Venice Fishing Pier",
-   "status": "unknown",
-   "status_detail": "DPH map shows no recent sample results for these stations",
+   "status": "advisory",
+   "status_detail": "DPH map: DPH108 Venice Beach exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "DPH108",
      "name": "DPH108 Venice Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1028,21 +1026,21 @@
     "site": "Venice Fishing Pier - 50 yards south",
     "id": 30
    },
-   "water_temp_f": 67.1,
+   "water_temp_f": 66.7,
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 4.4,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T13:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -1053,27 +1051,27 @@
    "lat": 33.944,
    "lon": -118.4441,
    "blurb": "a consistent, uncrowded beach break under the LAX flight path with jetties that shape the sand",
-   "status": "unknown",
-   "status_detail": "DPH map shows no recent sample results for these stations",
+   "status": "advisory",
+   "status_detail": "DPH map: DPH110 Dockweiler State Beach exceeds State standards / rain advisory (yellow); SMB-2-11 Dockweiler State Beach exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "DPH110",
      "name": "DPH110 Dockweiler State Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "SMB-2-11",
      "name": "SMB-2-11 Dockweiler State Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "F",
     "wet": "ns",
@@ -1081,21 +1079,21 @@
     "site": "North Westchester Storm Drain at Dockweiler State Beach",
     "id": 606
    },
-   "water_temp_f": 67.1,
+   "water_temp_f": 66.7,
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 8.8,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T13:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -1106,20 +1104,20 @@
    "lat": 33.9019,
    "lon": -118.4218,
    "blurb": "the South Bay's most consistent beach break, at the north end of Manhattan Beach",
-   "status": "unknown",
-   "status_detail": "DPH map shows no recent sample results for these stations",
+   "status": "advisory",
+   "status_detail": "DPH map: SMB 5-1 Manhattan County Beach exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "SMB 5-1",
      "name": "SMB 5-1 Manhattan County Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "B",
     "wet": "ns",
@@ -1127,21 +1125,21 @@
     "site": "Manhattan Beach- projection of 40th St.",
     "id": 43
    },
-   "water_temp_f": 67.1,
+   "water_temp_f": 66.7,
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 13.8,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T13:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -1152,27 +1150,27 @@
    "lat": 33.8937,
    "lon": -118.4183,
    "blurb": "peaky beach-break waves on either side of the Manhattan Beach Pier",
-   "status": "unknown",
-   "status_detail": "DPH map shows no recent sample results for these stations",
+   "status": "advisory",
+   "status_detail": "DPH map: DPH113 Manhattan County Beach exceeds State standards / rain advisory (yellow); DPH113B Manhattan County Beach exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "DPH113",
      "name": "DPH113 Manhattan County Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "DPH113B",
      "name": "DPH113B Manhattan County Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1180,21 +1178,21 @@
     "site": " Manhattan Beach, 50 yards south of storm drain at 28th Street",
     "id": 2182
    },
-   "water_temp_f": 67.1,
+   "water_temp_f": 66.7,
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 14.8,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T13:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -1205,20 +1203,20 @@
    "lat": 33.8729,
    "lon": -118.4077,
    "blurb": "a fun beach break by the Hermosa Pier that's best on combo swells",
-   "status": "unknown",
-   "status_detail": "DPH map shows no recent sample results for these stations",
+   "status": "advisory",
+   "status_detail": "DPH map: DPH114 Hermosa Beach exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "DPH114",
      "name": "DPH114 Hermosa Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1226,21 +1224,21 @@
     "site": "Hermosa Beach- projection of 26th St.",
     "id": 45
    },
-   "water_temp_f": 67.1,
+   "water_temp_f": 66.7,
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 17.3,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T13:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -1251,34 +1249,34 @@
    "lat": 33.8386,
    "lon": -118.3912,
    "blurb": "a heavy wedging peak at the south end of the King Harbor breakwater that needs a big west swell",
-   "status": "unknown",
-   "status_detail": "DPH map shows no recent sample results for these stations",
+   "status": "advisory",
+   "status_detail": "DPH map: SMB-6-2 Redondo County Beach exceeds State standards / rain advisory (yellow); SMB-6-3 Redondo Beach exceeds State standards / rain advisory (yellow); DPH116 Redondo Beach exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "SMB-6-2",
      "name": "SMB-6-2 Redondo County Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "SMB-6-3",
      "name": "SMB-6-3 Redondo Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "DPH116",
      "name": "DPH116 Redondo Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "D",
     "wet": "ns",
@@ -1286,21 +1284,21 @@
     "site": "Redondo Municipal Pier 100 yards south",
     "id": 640
    },
-   "water_temp_f": 67.1,
+   "water_temp_f": 66.7,
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 21.3,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T13:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -1311,27 +1309,27 @@
    "lat": 33.8044,
    "lon": -118.3942,
    "blurb": "a beach break at Torrance Beach leading to the Haggerty's reef at the foot of Palos Verdes",
-   "status": "unknown",
-   "status_detail": "DPH map shows no recent sample results for these stations",
+   "status": "advisory",
+   "status_detail": "DPH map: SMB-6-6 Torrance Beach exceeds State standards / rain advisory (yellow); SMB-7-1 Palos Verdes Beach exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "SMB-6-6",
      "name": "SMB-6-6 Torrance Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     },
     {
      "id": "SMB-7-1",
      "name": "SMB-7-1 Palos Verdes Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "F",
     "wet": "ns",
@@ -1339,21 +1337,21 @@
     "site": "Malaga Cove, Palos Verdes Estates - at trail outlet",
     "id": 51
    },
-   "water_temp_f": 67.6,
+   "water_temp_f": 67.8,
    "temp_source": "NOAA NDBC 46256 \u2013 Long Beach Channel, CA (215)",
    "temp_station": "46256",
    "temp_distance_km": 21.3,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -1364,20 +1362,20 @@
    "lat": 33.7177,
    "lon": -118.322,
    "blurb": "a rocky reef and point zone on the south side of Palos Verdes that likes winter swells",
-   "status": "unknown",
-   "status_detail": "DPH map shows no recent sample results for these stations",
+   "status": "advisory",
+   "status_detail": "DPH map: SMB-7-6 Royal Palms State Beach exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "SMB-7-6",
      "name": "SMB-7-6 Royal Palms State Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1385,21 +1383,21 @@
     "site": "Royal Palms State Beach",
     "id": 57
    },
-   "water_temp_f": 67.6,
+   "water_temp_f": 67.8,
    "temp_source": "NOAA NDBC 46256 \u2013 Long Beach Channel, CA (215)",
    "temp_station": "46256",
    "temp_distance_km": 11.4,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -1410,20 +1408,20 @@
    "lat": 33.7092,
    "lon": -118.283,
    "blurb": "an outer-breakwater beach in San Pedro that only breaks on big south swells",
-   "status": "unknown",
-   "status_detail": "DPH map shows no recent sample results for these stations",
+   "status": "advisory",
+   "status_detail": "DPH map: SMB-7-9 Outer Cabrillo Beach exceeds State standards / rain advisory (yellow)",
    "stations": [
     {
      "id": "SMB-7-9",
      "name": "SMB-7-9 Outer Cabrillo Beach",
-     "color": "FFFFFF",
-     "status": "unknown",
-     "label": "no recent sample results"
+     "color": "F4EB37",
+     "status": "advisory",
+     "label": "exceeds State standards / rain advisory (yellow)"
     }
    ],
    "source": "LA County Dept. of Public Health",
    "source_url": "http://publichealth.lacounty.gov/phcommon/public/eh/water_quality/beach_grades.cfm",
-   "status_updated": "Monday December 28, 2026 11:00am",
+   "status_updated": "Tuesday December 29, 2026 5:00 am",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1431,21 +1429,21 @@
     "site": "Cabrillo Beach- oceanside",
     "id": 59
    },
-   "water_temp_f": 67.6,
+   "water_temp_f": 67.8,
    "temp_source": "NOAA NDBC 46256 \u2013 Long Beach Channel, CA (215)",
    "temp_station": "46256",
    "temp_distance_km": 7.7,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.06,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T06:53:00Z",
-    "observations": 57
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 59
    },
    "rain_flag": false
   },
@@ -1461,7 +1459,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1469,21 +1467,21 @@
     "site": "Seal Beach Pier, 250ft. downcoast",
     "id": 508
    },
-   "water_temp_f": 67.6,
+   "water_temp_f": 67.8,
    "temp_source": "NOAA NDBC 46256 \u2013 Long Beach Channel, CA (215)",
    "temp_station": "46256",
    "temp_distance_km": 9.7,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -1499,7 +1497,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1507,21 +1505,21 @@
     "site": "Bolsa Chica Beach - across from the Reserve Flood Gates",
     "id": 143
    },
-   "water_temp_f": 67.6,
+   "water_temp_f": 67.8,
    "temp_source": "NOAA NDBC 46256 \u2013 Long Beach Channel, CA (215)",
    "temp_station": "46256",
    "temp_distance_km": 13.5,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -1537,7 +1535,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "A",
     "wet": "ns",
@@ -1545,21 +1543,21 @@
     "site": "Huntington City Beach - Bluffs at Dog Beach",
     "id": 145
    },
-   "water_temp_f": 67.6,
+   "water_temp_f": 67.8,
    "temp_source": "NOAA NDBC 46256 \u2013 Long Beach Channel, CA (215)",
    "temp_station": "46256",
    "temp_distance_km": 16.2,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -1575,7 +1573,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1583,21 +1581,21 @@
     "site": "Huntington City Beach - Huntington Street",
     "id": 147
    },
-   "water_temp_f": 68.5,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46253 \u2013 San Pedro South, CA (213)",
    "temp_station": "46253",
    "temp_distance_km": 18.8,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -1613,7 +1611,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "A",
     "wet": "A",
@@ -1621,21 +1619,21 @@
     "site": "Huntington State Beach- projection of Magnolia Street",
     "id": 149
    },
-   "water_temp_f": 68.5,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46253 \u2013 San Pedro South, CA (213)",
    "temp_station": "46253",
    "temp_distance_km": 20.3,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -1651,7 +1649,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "B",
     "wet": "ns",
@@ -1659,21 +1657,21 @@
     "site": "Newport Beach- projection of 52nd/53rd Street",
     "id": 153
    },
-   "water_temp_f": 68.5,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46253 \u2013 San Pedro South, CA (213)",
    "temp_station": "46253",
    "temp_distance_km": 22.6,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -1689,7 +1687,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "C",
     "wet": "ns",
@@ -1697,21 +1695,21 @@
     "site": "Balboa Beach - The Wedge",
     "id": 157
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 24.9,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -1727,7 +1725,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "A",
     "wet": "ns",
@@ -1735,21 +1733,21 @@
     "site": "Corona del Mar Beach",
     "id": 295
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 24.5,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -1765,7 +1763,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1773,21 +1771,21 @@
     "site": "Crystal Cove",
     "id": 296
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 21.6,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -1803,7 +1801,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "A",
     "wet": "ns",
@@ -1811,21 +1809,21 @@
     "site": "Laguna Beach- Laguna Main Beach",
     "id": 210
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 14.5,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -1841,7 +1839,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1849,21 +1847,21 @@
     "site": "Laguna Beach- Projection of Bluebird Canyon",
     "id": 212
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 12.8,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -1879,7 +1877,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "A",
     "wet": "ns",
@@ -1887,21 +1885,21 @@
     "site": "Salt Creek County Beach",
     "id": 255
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 5.6,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -1917,7 +1915,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "C",
     "wet": "ns",
@@ -1925,21 +1923,21 @@
     "site": "Doheny State Beach - Mid Beach",
     "id": 228
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 2.0,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -1955,7 +1953,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1963,21 +1961,21 @@
     "site": "Poche Beach",
     "id": 238
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 3.2,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -1993,7 +1991,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -2001,21 +1999,21 @@
     "site": "San Clemente Pier drain (Point Zero)",
     "id": 1051
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 6.2,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -2031,7 +2029,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-29T05:46:15Z",
+   "status_updated": "2026-12-29T14:32:47Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -2039,21 +2037,21 @@
     "site": "San Clemente - T Street",
     "id": 535
    },
-   "water_temp_f": 68.2,
+   "water_temp_f": 68.4,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 6.5,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.0,
-    "last_rain": null,
+    "inches_72h": 0.01,
+    "last_rain": "2026-12-29T09:53:00Z",
     "rain_flag": false,
     "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:53:00Z",
-    "observations": 59
+    "coverage_from": "2026-12-26T14:53:00Z",
+    "observations": 60
    },
    "rain_flag": false
   },
@@ -2077,23 +2075,23 @@
     "site": "San Onofre State Beach, Trestles San Mateo Crk",
     "id": 2112
    },
-   "water_temp_f": 69.1,
+   "water_temp_f": 68.9,
    "temp_source": "NOAA NDBC 46277 \u2013 Green Beach Offshore, CA (271)",
    "temp_station": "46277",
    "temp_distance_km": 8.1,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T14:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Oceanside Harbor",
@@ -2128,23 +2126,23 @@
     "site": "Oceanside, San Luis Rey River outlet",
     "id": 268
    },
-   "water_temp_f": 69.1,
+   "water_temp_f": 68.9,
    "temp_source": "NOAA NDBC 46224 \u2013 Oceanside Offshore, CA (045)",
    "temp_station": "46224",
    "temp_distance_km": 7.8,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Oceanside Pier",
@@ -2179,23 +2177,23 @@
     "site": "Oceanside, projection of Tyson St.",
     "id": 272
    },
-   "water_temp_f": 69.1,
+   "water_temp_f": 68.9,
    "temp_source": "NOAA NDBC 46224 \u2013 Oceanside Offshore, CA (045)",
    "temp_station": "46224",
    "temp_distance_km": 8.3,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Tamarack",
@@ -2218,23 +2216,23 @@
    "source_url": "https://www.sdbeachinfo.com/",
    "status_updated": "2026-12-29T00:07:30Z",
    "grade": null,
-   "water_temp_f": 68.5,
+   "water_temp_f": 68.2,
    "temp_source": "NOAA NDBC 46274 \u2013 Leucadia Nearshore, CA (262)",
    "temp_station": "46274",
    "temp_distance_km": 9.7,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T14:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Ponto (South Carlsbad)",
@@ -2269,23 +2267,23 @@
     "site": "Carlsbad, projection of Ponto Dr.",
     "id": 286
    },
-   "water_temp_f": 68.5,
+   "water_temp_f": 68.2,
    "temp_source": "NOAA NDBC 46274 \u2013 Leucadia Nearshore, CA (262)",
    "temp_station": "46274",
    "temp_distance_km": 5.0,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T14:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Moonlight Beach",
@@ -2314,23 +2312,23 @@
     "site": "Encinitas, Moonlight Beach (Cottonwood Creek outlet)",
     "id": 290
    },
-   "water_temp_f": 68.5,
+   "water_temp_f": 68.2,
    "temp_source": "NOAA NDBC 46274 \u2013 Leucadia Nearshore, CA (262)",
    "temp_station": "46274",
    "temp_distance_km": 2.1,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T14:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Swami's",
@@ -2359,23 +2357,23 @@
     "site": "Encinitas, San Elijo State Park, Pipes surf break",
     "id": 607
    },
-   "water_temp_f": 68.5,
+   "water_temp_f": 68.2,
    "temp_source": "NOAA NDBC 46274 \u2013 Leucadia Nearshore, CA (262)",
    "temp_station": "46274",
    "temp_distance_km": 3.6,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T14:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Pipes (San Elijo)",
@@ -2410,23 +2408,23 @@
     "site": "Encinitas, San Elijo State Park, Pipes surf break",
     "id": 607
    },
-   "water_temp_f": 68.5,
+   "water_temp_f": 68.2,
    "temp_source": "NOAA NDBC 46274 \u2013 Leucadia Nearshore, CA (262)",
    "temp_station": "46274",
    "temp_distance_km": 4.4,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T14:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Cardiff Reef",
@@ -2461,23 +2459,23 @@
     "site": "Encinitas, San Elijo State Park (proj. of Liverpool Dr.)",
     "id": 293
    },
-   "water_temp_f": 68.5,
+   "water_temp_f": 68.2,
    "temp_source": "NOAA NDBC 46274 \u2013 Leucadia Nearshore, CA (262)",
    "temp_station": "46274",
    "temp_distance_km": 6.0,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T14:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Seaside Reef",
@@ -2516,19 +2514,19 @@
    "temp_source": "NOAA NDBC 46266 \u2013 Del Mar Nearshore, CA (153)",
    "temp_station": "46266",
    "temp_distance_km": 4.9,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Del Mar (15th Street)",
@@ -2567,19 +2565,19 @@
    "temp_source": "NOAA NDBC 46266 \u2013 Del Mar Nearshore, CA (153)",
    "temp_station": "46266",
    "temp_distance_km": 1.0,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Torrey Pines State Beach",
@@ -2612,19 +2610,19 @@
    "temp_source": "NOAA NDBC 46266 \u2013 Del Mar Nearshore, CA (153)",
    "temp_station": "46266",
    "temp_distance_km": 3.0,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Black's Beach",
@@ -2650,19 +2648,19 @@
    "temp_source": "NOAA NDBC 46254 \u2013 SCRIPPS Nearshore, CA (201)",
    "temp_station": "46254",
    "temp_distance_km": 1.8,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "La Jolla Shores",
@@ -2719,19 +2717,19 @@
    "temp_source": "NOAA NDBC 46254 \u2013 SCRIPPS Nearshore, CA (201)",
    "temp_station": "46254",
    "temp_distance_km": 1.6,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "La Jolla Cove",
@@ -2764,19 +2762,19 @@
    "temp_source": "NOAA NDBC 46254 \u2013 SCRIPPS Nearshore, CA (201)",
    "temp_station": "46254",
    "temp_distance_km": 2.0,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Windansea",
@@ -2821,19 +2819,19 @@
    "temp_source": "NOAA NDBC 46254 \u2013 SCRIPPS Nearshore, CA (201)",
    "temp_station": "46254",
    "temp_distance_km": 4.5,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Tourmaline",
@@ -2866,19 +2864,19 @@
    "temp_source": "NOAA NDBC 46254 \u2013 SCRIPPS Nearshore, CA (201)",
    "temp_station": "46254",
    "temp_distance_km": 7.0,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Pacific Beach (Crystal Pier)",
@@ -2911,19 +2909,19 @@
    "temp_source": "NOAA NDBC 46254 \u2013 SCRIPPS Nearshore, CA (201)",
    "temp_station": "46254",
    "temp_distance_km": 8.2,
-   "temp_time": "2026-12-29T04:56:00Z",
+   "temp_time": "2026-12-29T13:56:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Mission Beach",
@@ -2958,23 +2956,23 @@
     "site": "Mission Beach, Belmont Park",
     "id": 525
    },
-   "water_temp_f": 63.3,
+   "water_temp_f": 63.1,
    "temp_source": "NOAA NDBC SDBC1 \u2013 9410170 - San Diego, CA",
    "temp_station": "SDBC1",
    "temp_distance_km": 9.8,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T13:30:00Z",
    "wear": "3/2 fullsuit",
    "wear_key": "full_3_2",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Ocean Beach Pier",
@@ -3009,23 +3007,23 @@
     "site": "Ocean Beach, Ocean Pier (proj. of Narragansett Ave.)",
     "id": 355
    },
-   "water_temp_f": 63.3,
+   "water_temp_f": 63.1,
    "temp_source": "NOAA NDBC SDBC1 \u2013 9410170 - San Diego, CA",
    "temp_station": "SDBC1",
    "temp_distance_km": 8.4,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T13:30:00Z",
    "wear": "3/2 fullsuit",
    "wear_key": "full_3_2",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Sunset Cliffs",
@@ -3060,23 +3058,23 @@
     "site": "Sunset Cliffs, projection of Ladera Street",
     "id": 357
    },
-   "water_temp_f": 63.3,
+   "water_temp_f": 63.1,
    "temp_source": "NOAA NDBC SDBC1 \u2013 9410170 - San Diego, CA",
    "temp_station": "SDBC1",
    "temp_distance_km": 7.8,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T13:30:00Z",
    "wear": "3/2 fullsuit",
    "wear_key": "full_3_2",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Coronado",
@@ -3117,23 +3115,23 @@
     "site": "Coronado, projection of Ave. del Sol",
     "id": 370
    },
-   "water_temp_f": 63.3,
+   "water_temp_f": 63.1,
    "temp_source": "NOAA NDBC SDBC1 \u2013 9410170 - San Diego, CA",
    "temp_station": "SDBC1",
    "temp_distance_km": 3.7,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T13:30:00Z",
    "wear": "3/2 fullsuit",
    "wear_key": "full_3_2",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Silver Strand State Beach",
@@ -3168,23 +3166,23 @@
     "site": "Coronado, Silver Strand",
     "id": 371
    },
-   "water_temp_f": 63.3,
+   "water_temp_f": 63.1,
    "temp_source": "NOAA NDBC SDBC1 \u2013 9410170 - San Diego, CA",
    "temp_station": "SDBC1",
    "temp_distance_km": 10.3,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T13:30:00Z",
    "wear": "3/2 fullsuit",
    "wear_key": "full_3_2",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   },
   {
    "name": "Imperial Beach Pier",
@@ -3231,23 +3229,23 @@
     "site": "Imperial Beach, projection of Carnation Av.",
     "id": 372
    },
-   "water_temp_f": 63.3,
+   "water_temp_f": 63.1,
    "temp_source": "NOAA NDBC SDBC1 \u2013 9410170 - San Diego, CA",
    "temp_station": "SDBC1",
    "temp_distance_km": 15.5,
-   "temp_time": "2026-12-29T05:00:00Z",
+   "temp_time": "2026-12-29T13:30:00Z",
    "wear": "3/2 fullsuit",
    "wear_key": "full_3_2",
    "rain": {
     "station": "KSAN",
-    "inches_72h": 0.0,
-    "last_rain": null,
-    "rain_flag": false,
-    "hours_remaining": null,
-    "coverage_from": "2026-12-26T05:51:00Z",
-    "observations": 60
+    "inches_72h": 0.29,
+    "last_rain": "2026-12-29T13:51:00Z",
+    "rain_flag": true,
+    "hours_remaining": 71,
+    "coverage_from": "2026-12-26T14:51:00Z",
+    "observations": 61
    },
-   "rain_flag": false
+   "rain_flag": true
   }
  ]
 }

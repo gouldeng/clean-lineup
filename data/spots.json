@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T18:58:34Z",
+ "generated": "2026-12-31T21:11:05Z",
  "spot_count": 65,
  "status_counts": {
   "closed": 1,
@@ -10,7 +10,7 @@
  "sources": {
   "sd_sdbeachinfo": {
    "ok": true,
-   "seconds": 9.7
+   "seconds": 10.2
   },
   "la_dph_map_kml": {
    "ok": true,
@@ -18,35 +18,35 @@
   },
   "la_dph_page": {
    "ok": true,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   "oc_ocbeachinfo": {
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "vc_safebeaches_arcgis": {
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "sb_ocean_water_arcgis": {
    "ok": true,
-   "seconds": 0.5
+   "seconds": 0.2
   },
   "healthebay_grades": {
    "ok": true,
-   "seconds": 0.3
+   "seconds": 0.7
   },
   "ndbc_water_temp": {
    "ok": true,
-   "seconds": 9.4
+   "seconds": 8.8
   },
   "nws_rain_KLAX": {
    "ok": true,
-   "seconds": 1.0
+   "seconds": 1.2
   },
   "nws_rain_KSNA": {
    "ok": true,
-   "seconds": 0.9
+   "seconds": 1.1
   },
   "nws_rain_KSAN": {
    "ok": true,
@@ -54,11 +54,11 @@
   },
   "nws_rain_KOXR": {
    "ok": true,
-   "seconds": 1.0
+   "seconds": 1.7
   },
   "nws_rain_KSBA": {
    "ok": true,
-   "seconds": 1.0
+   "seconds": 1.1
   }
  },
  "county_notes": {
@@ -96,48 +96,48 @@
   "rain": {
    "Los Angeles": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "Orange": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "San Diego": {
     "station": "KSAN",
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "Ventura": {
     "station": "KOXR",
-    "inches_72h": 2.73,
-    "last_rain": "2026-12-31T17:51:00Z",
+    "inches_72h": 2.87,
+    "last_rain": "2026-12-31T18:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 71,
+    "hours_remaining": 70,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "Santa Barbara": {
     "station": "KSBA",
-    "inches_72h": 1.79,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 1.84,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 62
+    "observations": 64
    }
   }
  },
@@ -173,17 +173,17 @@
    "temp_source": "NOAA NDBC 46053 \u2013 EAST SANTA BARBARA  - 12NM Southwest of Santa Barbara, CA",
    "temp_station": "46053",
    "temp_distance_km": 18.3,
-   "temp_time": "2026-12-31T18:20:00Z",
+   "temp_time": "2026-12-31T20:10:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSBA",
-    "inches_72h": 1.79,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 1.84,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 62
+    "observations": 64
    },
    "rain_flag": true
   },
@@ -218,17 +218,17 @@
    "temp_source": "NOAA NDBC 46053 \u2013 EAST SANTA BARBARA  - 12NM Southwest of Santa Barbara, CA",
    "temp_station": "46053",
    "temp_distance_km": 22.0,
-   "temp_time": "2026-12-31T18:20:00Z",
+   "temp_time": "2026-12-31T20:10:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSBA",
-    "inches_72h": 1.79,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 1.84,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 62
+    "observations": 64
    },
    "rain_flag": true
   },
@@ -263,17 +263,17 @@
    "temp_source": "NOAA NDBC 46053 \u2013 EAST SANTA BARBARA  - 12NM Southwest of Santa Barbara, CA",
    "temp_station": "46053",
    "temp_distance_km": 33.7,
-   "temp_time": "2026-12-31T18:20:00Z",
+   "temp_time": "2026-12-31T20:10:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSBA",
-    "inches_72h": 1.79,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 1.84,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 62
+    "observations": 64
    },
    "rain_flag": true
   },
@@ -314,17 +314,17 @@
    "temp_source": "NOAA NDBC 46053 \u2013 EAST SANTA BARBARA  - 12NM Southwest of Santa Barbara, CA",
    "temp_station": "46053",
    "temp_distance_km": 36.5,
-   "temp_time": "2026-12-31T18:20:00Z",
+   "temp_time": "2026-12-31T20:10:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KOXR",
-    "inches_72h": 2.73,
-    "last_rain": "2026-12-31T17:51:00Z",
+    "inches_72h": 2.87,
+    "last_rain": "2026-12-31T18:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 71,
+    "hours_remaining": 70,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -359,17 +359,17 @@
    "temp_source": "NOAA NDBC 46053 \u2013 EAST SANTA BARBARA  - 12NM Southwest of Santa Barbara, CA",
    "temp_station": "46053",
    "temp_distance_km": 49.4,
-   "temp_time": "2026-12-31T18:20:00Z",
+   "temp_time": "2026-12-31T20:10:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KOXR",
-    "inches_72h": 2.73,
-    "last_rain": "2026-12-31T17:51:00Z",
+    "inches_72h": 2.87,
+    "last_rain": "2026-12-31T18:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 71,
+    "hours_remaining": 70,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -416,17 +416,17 @@
    "temp_source": "NOAA NDBC 46053 \u2013 EAST SANTA BARBARA  - 12NM Southwest of Santa Barbara, CA",
    "temp_station": "46053",
    "temp_distance_km": 50.3,
-   "temp_time": "2026-12-31T18:20:00Z",
+   "temp_time": "2026-12-31T20:10:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KOXR",
-    "inches_72h": 2.73,
-    "last_rain": "2026-12-31T17:51:00Z",
+    "inches_72h": 2.87,
+    "last_rain": "2026-12-31T18:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 71,
+    "hours_remaining": 70,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -473,17 +473,17 @@
    "temp_source": "NOAA NDBC 46025 \u2013 Santa Monica Basin - 33NM WSW of Santa Monica, CA",
    "temp_station": "46025",
    "temp_distance_km": 45.7,
-   "temp_time": "2026-12-31T18:30:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KOXR",
-    "inches_72h": 2.73,
-    "last_rain": "2026-12-31T17:51:00Z",
+    "inches_72h": 2.87,
+    "last_rain": "2026-12-31T18:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 71,
+    "hours_remaining": 70,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -518,17 +518,17 @@
    "temp_source": "NOAA NDBC 46025 \u2013 Santa Monica Basin - 33NM WSW of Santa Monica, CA",
    "temp_station": "46025",
    "temp_distance_km": 43.2,
-   "temp_time": "2026-12-31T18:30:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KOXR",
-    "inches_72h": 2.73,
-    "last_rain": "2026-12-31T17:51:00Z",
+    "inches_72h": 2.87,
+    "last_rain": "2026-12-31T18:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 71,
+    "hours_remaining": 70,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -567,21 +567,21 @@
     "site": "Leo Carrillo Beach, at Arroyo Sequit Creek mouth",
     "id": 1
    },
-   "water_temp_f": 67.3,
+   "water_temp_f": 67.8,
    "temp_source": "NOAA NDBC 46268 \u2013 Topanga Nearshore, CA (103)",
    "temp_station": "46268",
    "temp_distance_km": 32.9,
-   "temp_time": "2026-12-31T16:00:00Z",
+   "temp_time": "2026-12-31T20:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -634,21 +634,21 @@
     "site": "Zuma Beach at Zuma Creek mouth",
     "id": 4
    },
-   "water_temp_f": 67.3,
+   "water_temp_f": 67.8,
    "temp_source": "NOAA NDBC 46268 \u2013 Topanga Nearshore, CA (103)",
    "temp_station": "46268",
    "temp_distance_km": 22.4,
-   "temp_time": "2026-12-31T16:00:00Z",
+   "temp_time": "2026-12-31T20:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -680,21 +680,21 @@
     "site": "Walnut Creek outlet, projection of Wildlife Road",
     "id": 595
    },
-   "water_temp_f": 67.3,
+   "water_temp_f": 67.8,
    "temp_source": "NOAA NDBC 46268 \u2013 Topanga Nearshore, CA (103)",
    "temp_station": "46268",
    "temp_distance_km": 19.7,
-   "temp_time": "2026-12-31T16:00:00Z",
+   "temp_time": "2026-12-31T20:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -747,21 +747,21 @@
     "site": "Surfrider Beach at Malibu Colony fence",
     "id": 8
    },
-   "water_temp_f": 67.3,
+   "water_temp_f": 67.8,
    "temp_source": "NOAA NDBC 46268 \u2013 Topanga Nearshore, CA (103)",
    "temp_station": "46268",
    "temp_distance_km": 9.7,
-   "temp_time": "2026-12-31T16:00:00Z",
+   "temp_time": "2026-12-31T20:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -800,21 +800,21 @@
     "site": "Topanga Beach at creek mouth",
     "id": 14
    },
-   "water_temp_f": 67.3,
+   "water_temp_f": 67.8,
    "temp_source": "NOAA NDBC 46268 \u2013 Topanga Nearshore, CA (103)",
    "temp_station": "46268",
    "temp_distance_km": 1.8,
-   "temp_time": "2026-12-31T16:00:00Z",
+   "temp_time": "2026-12-31T20:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -860,21 +860,21 @@
     "site": "Will Rogers State Beach at 17200 PCH (1/4 mile east of Sunset drain)",
     "id": 15
    },
-   "water_temp_f": 67.3,
+   "water_temp_f": 67.8,
    "temp_source": "NOAA NDBC 46268 \u2013 Topanga Nearshore, CA (103)",
    "temp_station": "46268",
    "temp_distance_km": 3.2,
-   "temp_time": "2026-12-31T16:00:00Z",
+   "temp_time": "2026-12-31T20:00:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -924,17 +924,17 @@
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 0.2,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -984,17 +984,17 @@
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 2.9,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -1030,17 +1030,17 @@
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 4.4,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -1083,17 +1083,17 @@
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 8.8,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -1129,17 +1129,17 @@
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 13.8,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -1182,17 +1182,17 @@
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 14.8,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -1228,17 +1228,17 @@
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 17.3,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -1288,17 +1288,17 @@
    "temp_source": "NOAA NDBC ICAC1 \u2013 9410840 - Santa Monica Pier",
    "temp_station": "ICAC1",
    "temp_distance_km": 21.3,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -1337,21 +1337,21 @@
     "site": "Malaga Cove, Palos Verdes Estates - at trail outlet",
     "id": 51
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46256 \u2013 Long Beach Channel, CA (215)",
    "temp_station": "46256",
    "temp_distance_km": 21.3,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -1383,21 +1383,21 @@
     "site": "Royal Palms State Beach",
     "id": 57
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46256 \u2013 Long Beach Channel, CA (215)",
    "temp_station": "46256",
    "temp_distance_km": 11.4,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -1429,21 +1429,21 @@
     "site": "Cabrillo Beach- oceanside",
     "id": 59
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46256 \u2013 Long Beach Channel, CA (215)",
    "temp_station": "46256",
    "temp_distance_km": 7.7,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KLAX",
-    "inches_72h": 0.78,
-    "last_rain": "2026-12-31T17:53:00Z",
+    "inches_72h": 0.94,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
     "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 60
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -1459,7 +1459,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1467,21 +1467,21 @@
     "site": "Seal Beach Pier, 250ft. downcoast",
     "id": 508
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46256 \u2013 Long Beach Channel, CA (215)",
    "temp_station": "46256",
    "temp_distance_km": 9.7,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -1497,7 +1497,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1505,21 +1505,21 @@
     "site": "Bolsa Chica Beach - across from the Reserve Flood Gates",
     "id": 143
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46256 \u2013 Long Beach Channel, CA (215)",
    "temp_station": "46256",
    "temp_distance_km": 13.5,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -1535,7 +1535,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "A",
     "wet": "ns",
@@ -1543,21 +1543,21 @@
     "site": "Huntington City Beach - Bluffs at Dog Beach",
     "id": 145
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46256 \u2013 Long Beach Channel, CA (215)",
    "temp_station": "46256",
    "temp_distance_km": 16.2,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -1573,7 +1573,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1581,21 +1581,21 @@
     "site": "Huntington City Beach - Huntington Street",
     "id": 147
    },
-   "water_temp_f": 68.9,
+   "water_temp_f": 68.7,
    "temp_source": "NOAA NDBC 46253 \u2013 San Pedro South, CA (213)",
    "temp_station": "46253",
    "temp_distance_km": 18.8,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -1611,7 +1611,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "A",
     "wet": "A",
@@ -1619,21 +1619,21 @@
     "site": "Huntington State Beach- projection of Magnolia Street",
     "id": 149
    },
-   "water_temp_f": 68.9,
+   "water_temp_f": 68.7,
    "temp_source": "NOAA NDBC 46253 \u2013 San Pedro South, CA (213)",
    "temp_station": "46253",
    "temp_distance_km": 20.3,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -1649,7 +1649,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "B",
     "wet": "ns",
@@ -1657,21 +1657,21 @@
     "site": "Newport Beach- projection of 52nd/53rd Street",
     "id": 153
    },
-   "water_temp_f": 68.9,
+   "water_temp_f": 68.7,
    "temp_source": "NOAA NDBC 46253 \u2013 San Pedro South, CA (213)",
    "temp_station": "46253",
    "temp_distance_km": 22.6,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -1687,7 +1687,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "C",
     "wet": "ns",
@@ -1695,21 +1695,21 @@
     "site": "Balboa Beach - The Wedge",
     "id": 157
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 24.9,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -1725,7 +1725,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "A",
     "wet": "ns",
@@ -1733,21 +1733,21 @@
     "site": "Corona del Mar Beach",
     "id": 295
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 24.5,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -1763,7 +1763,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1771,21 +1771,21 @@
     "site": "Crystal Cove",
     "id": 296
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 21.6,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -1801,7 +1801,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "A",
     "wet": "ns",
@@ -1809,21 +1809,21 @@
     "site": "Laguna Beach- Laguna Main Beach",
     "id": 210
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 14.5,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -1839,7 +1839,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1847,21 +1847,21 @@
     "site": "Laguna Beach- Projection of Bluebird Canyon",
     "id": 212
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 12.8,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -1877,7 +1877,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "A",
     "wet": "ns",
@@ -1885,21 +1885,21 @@
     "site": "Salt Creek County Beach",
     "id": 255
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 5.6,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -1915,7 +1915,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "C",
     "wet": "ns",
@@ -1923,21 +1923,21 @@
     "site": "Doheny State Beach - Mid Beach",
     "id": 228
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 2.0,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -1953,7 +1953,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1961,21 +1961,21 @@
     "site": "Poche Beach",
     "id": 238
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 3.2,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -1991,7 +1991,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -1999,21 +1999,21 @@
     "site": "San Clemente Pier drain (Point Zero)",
     "id": 1051
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 6.2,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -2029,7 +2029,7 @@
    "stations": [],
    "source": "OC Health Care Agency (ocbeachinfo.com)",
    "source_url": "https://ocbeachinfo.com/",
-   "status_updated": "2026-12-31T18:58:34Z",
+   "status_updated": "2026-12-31T21:11:05Z",
    "grade": {
     "dry": "A+",
     "wet": "ns",
@@ -2037,21 +2037,21 @@
     "site": "San Clemente - T Street",
     "id": 535
    },
-   "water_temp_f": 67.8,
+   "water_temp_f": 68.0,
    "temp_source": "NOAA NDBC 46285 \u2013 Capistrano Beach Nearshore, CA (284)",
    "temp_station": "46285",
    "temp_distance_km": 6.5,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
     "station": "KSNA",
-    "inches_72h": 0.37,
-    "last_rain": "2026-12-31T16:53:00Z",
+    "inches_72h": 0.54,
+    "last_rain": "2026-12-31T19:53:00Z",
     "rain_flag": true,
-    "hours_remaining": 70,
+    "hours_remaining": 71,
     "coverage_from": "2026-12-28T21:53:00Z",
-    "observations": 61
+    "observations": 63
    },
    "rain_flag": true
   },
@@ -2079,7 +2079,7 @@
    "temp_source": "NOAA NDBC 46277 \u2013 Green Beach Offshore, CA (271)",
    "temp_station": "46277",
    "temp_distance_km": 8.1,
-   "temp_time": "2026-12-31T18:30:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2087,9 +2087,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2130,7 +2130,7 @@
    "temp_source": "NOAA NDBC 46224 \u2013 Oceanside Offshore, CA (045)",
    "temp_station": "46224",
    "temp_distance_km": 7.8,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2138,9 +2138,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2181,7 +2181,7 @@
    "temp_source": "NOAA NDBC 46224 \u2013 Oceanside Offshore, CA (045)",
    "temp_station": "46224",
    "temp_distance_km": 8.3,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2189,9 +2189,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2220,7 +2220,7 @@
    "temp_source": "NOAA NDBC 46274 \u2013 Leucadia Nearshore, CA (262)",
    "temp_station": "46274",
    "temp_distance_km": 9.7,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2228,9 +2228,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2271,7 +2271,7 @@
    "temp_source": "NOAA NDBC 46274 \u2013 Leucadia Nearshore, CA (262)",
    "temp_station": "46274",
    "temp_distance_km": 5.0,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2279,9 +2279,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2316,7 +2316,7 @@
    "temp_source": "NOAA NDBC 46274 \u2013 Leucadia Nearshore, CA (262)",
    "temp_station": "46274",
    "temp_distance_km": 2.1,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2324,9 +2324,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2361,7 +2361,7 @@
    "temp_source": "NOAA NDBC 46274 \u2013 Leucadia Nearshore, CA (262)",
    "temp_station": "46274",
    "temp_distance_km": 3.6,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2369,9 +2369,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2412,7 +2412,7 @@
    "temp_source": "NOAA NDBC 46274 \u2013 Leucadia Nearshore, CA (262)",
    "temp_station": "46274",
    "temp_distance_km": 4.4,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2420,9 +2420,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2463,7 +2463,7 @@
    "temp_source": "NOAA NDBC 46274 \u2013 Leucadia Nearshore, CA (262)",
    "temp_station": "46274",
    "temp_distance_km": 6.0,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2471,9 +2471,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2514,7 +2514,7 @@
    "temp_source": "NOAA NDBC 46266 \u2013 Del Mar Nearshore, CA (153)",
    "temp_station": "46266",
    "temp_distance_km": 4.9,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2522,9 +2522,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2565,7 +2565,7 @@
    "temp_source": "NOAA NDBC 46266 \u2013 Del Mar Nearshore, CA (153)",
    "temp_station": "46266",
    "temp_distance_km": 1.0,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2573,9 +2573,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2610,7 +2610,7 @@
    "temp_source": "NOAA NDBC 46266 \u2013 Del Mar Nearshore, CA (153)",
    "temp_station": "46266",
    "temp_distance_km": 3.0,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2618,9 +2618,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2648,7 +2648,7 @@
    "temp_source": "NOAA NDBC LJAC1 \u2013 9410230 - La Jolla, CA",
    "temp_station": "LJAC1",
    "temp_distance_km": 1.3,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2656,9 +2656,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2717,7 +2717,7 @@
    "temp_source": "NOAA NDBC LJAC1 \u2013 9410230 - La Jolla, CA",
    "temp_station": "LJAC1",
    "temp_distance_km": 1.3,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2725,9 +2725,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2762,7 +2762,7 @@
    "temp_source": "NOAA NDBC 46254 \u2013 SCRIPPS Nearshore, CA (201)",
    "temp_station": "46254",
    "temp_distance_km": 2.0,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2770,9 +2770,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2819,7 +2819,7 @@
    "temp_source": "NOAA NDBC 46254 \u2013 SCRIPPS Nearshore, CA (201)",
    "temp_station": "46254",
    "temp_distance_km": 4.5,
-   "temp_time": "2026-12-31T18:26:00Z",
+   "temp_time": "2026-12-31T20:26:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2827,9 +2827,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2864,7 +2864,7 @@
    "temp_source": "NOAA NDBC LJAC1 \u2013 9410230 - La Jolla, CA",
    "temp_station": "LJAC1",
    "temp_distance_km": 6.9,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2872,9 +2872,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2909,7 +2909,7 @@
    "temp_source": "NOAA NDBC LJAC1 \u2013 9410230 - La Jolla, CA",
    "temp_station": "LJAC1",
    "temp_distance_km": 8.1,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "Springsuit or 2mm",
    "wear_key": "spring_2mm",
    "rain": {
@@ -2917,9 +2917,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -2960,7 +2960,7 @@
    "temp_source": "NOAA NDBC SDBC1 \u2013 9410170 - San Diego, CA",
    "temp_station": "SDBC1",
    "temp_distance_km": 9.8,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "3/2 fullsuit",
    "wear_key": "full_3_2",
    "rain": {
@@ -2968,9 +2968,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -3011,7 +3011,7 @@
    "temp_source": "NOAA NDBC SDBC1 \u2013 9410170 - San Diego, CA",
    "temp_station": "SDBC1",
    "temp_distance_km": 8.4,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "3/2 fullsuit",
    "wear_key": "full_3_2",
    "rain": {
@@ -3019,9 +3019,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -3062,7 +3062,7 @@
    "temp_source": "NOAA NDBC SDBC1 \u2013 9410170 - San Diego, CA",
    "temp_station": "SDBC1",
    "temp_distance_km": 7.8,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "3/2 fullsuit",
    "wear_key": "full_3_2",
    "rain": {
@@ -3070,9 +3070,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -3119,7 +3119,7 @@
    "temp_source": "NOAA NDBC SDBC1 \u2013 9410170 - San Diego, CA",
    "temp_station": "SDBC1",
    "temp_distance_km": 3.7,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "3/2 fullsuit",
    "wear_key": "full_3_2",
    "rain": {
@@ -3127,9 +3127,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -3170,7 +3170,7 @@
    "temp_source": "NOAA NDBC SDBC1 \u2013 9410170 - San Diego, CA",
    "temp_station": "SDBC1",
    "temp_distance_km": 10.3,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "3/2 fullsuit",
    "wear_key": "full_3_2",
    "rain": {
@@ -3178,9 +3178,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   },
@@ -3233,7 +3233,7 @@
    "temp_source": "NOAA NDBC SDBC1 \u2013 9410170 - San Diego, CA",
    "temp_station": "SDBC1",
    "temp_distance_km": 15.5,
-   "temp_time": "2026-12-31T18:00:00Z",
+   "temp_time": "2026-12-31T20:30:00Z",
    "wear": "3/2 fullsuit",
    "wear_key": "full_3_2",
    "rain": {
@@ -3241,9 +3241,9 @@
     "inches_72h": 0.43,
     "last_rain": "2026-12-31T14:51:00Z",
     "rain_flag": true,
-    "hours_remaining": 68,
+    "hours_remaining": 66,
     "coverage_from": "2026-12-28T21:51:00Z",
-    "observations": 61
+    "observations": 62
    },
    "rain_flag": true
   }
